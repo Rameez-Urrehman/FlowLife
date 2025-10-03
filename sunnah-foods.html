@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Discover the most powerful Sunnah foods and their health benefits in light of Hadith and science. Explore Ajwa dates, honey, olive oil, and more at ShifaFlow.com." />
+    <meta name="keywords"
+        content="Sunnah Foods, Ajwa Dates, Olive Oil, Honey in Islam, Islamic Diet, Tibb-e-Nabawi, Prophetic Medicine" />
+    <meta name="author" content="ShifaFlow Team" />
+    <title>Sunnah Foods | ShifaFlow</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+    <style>
+        :root {
+            --primary: #2e7d32;
+            --primary-light: #4caf50;
+            --primary-dark: #1b5e20;
+            --secondary: #8d6e63;
+            --accent: #ff9800;
+            --text-dark: #1c1c1c;
+            --text-light: #666;
+            --bg-light: #ffffff;
+            --bg-white: #ffffff;
+            --card-light: #ffffff;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        body.dark {
+            --primary: #388e3c;
+            --primary-light: #4caf50;
+            --primary-dark: #1b5e20;
+            --text-dark: #f1f1f1;
+            --text-light: #b0b0b0;
+            --bg-light: #121212;
+            --bg-white: #1e1e1e;
+            --card-light: #1e1e1e;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            transition: var(--transition);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: var(--primary);
+            color: #fff;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            color: var(--accent);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        nav ul li a:hover {
+            color: #c8e6c9;
+        }
+
+        .header-controls {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .dark-toggle {
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .dark-toggle:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            background: transparent;
+            border: none;
+            padding: 5px;
+        }
+
+        .menu-toggle span {
+            height: 3px;
+            width: 25px;
+            background: #fff;
+            margin: 4px 0;
+            transition: var(--transition);
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--primary-dark);
+                flex-direction: column;
+                display: none;
+                padding: 1rem 0;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            }
+
+            nav ul.show {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .menu-toggle.active span:nth-child(1) {
+                transform: rotate(45deg) translate(5px, 5px);
+            }
+
+            .menu-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .menu-toggle.active span:nth-child(3) {
+                transform: rotate(-45deg) translate(7px, -6px);
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 3rem 0;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+
+        /* Sunnah Foods Section */
+        .sunnah-foods {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--accent);
+        }
+
+        .section-title p {
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .foods-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .food-card {
+            background: var(--card-light);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .food-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .food-image {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-image i {
+            font-size: 3rem;
+            z-index: 2;
+        }
+
+        .food-content {
+            padding: 1.5rem;
+        }
+
+        .food-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-dark);
+        }
+
+        .food-content p {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .hadith-quote {
+            background: rgba(46, 125, 50, 0.1);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--primary);
+            border-left: 3px solid var(--primary);
+        }
+
+        .benefits-list {
+            margin-top: 1rem;
+        }
+
+        .benefits-list h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .benefits-list ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .benefits-list li {
+            margin-bottom: 0.3rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .benefits-list li:before {
+            content: '✓';
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        /* How to Use Section */
+        .usage-guide {
+            padding: 4rem 0;
+            background: rgba(46, 125, 50, 0.05);
+        }
+
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .guide-card {
+            background: var(--card-light);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .guide-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .guide-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .guide-card h3 {
+            color: var(--primary-dark);
+            margin-bottom: 1rem;
+        }
+
+        .guide-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .cta-box {
+            background: var(--card-light);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-box h2 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+
+        .cta-box p {
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            margin-top: 1rem;
+        }
+
+        .cta-button:hover {
+            background: #f57c00;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: #fff;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--accent);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #c8e6c9;
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover {
+            color: #fff;
+            padding-left: 5px;
+        }
+
+        .footer-links a i {
+            width: 20px;
+            text-align: center;
+        }
+
+        .footer-about p {
+            color: #c8e6c9;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: #fff;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-newsletter p {
+            color: #c8e6c9;
+            margin-bottom: 1.5rem;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 10px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+        }
+
+        .newsletter-form input::placeholder {
+            color: #c8e6c9;
+        }
+
+        .newsletter-form button {
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            padding: 0 20px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-form button:hover {
+            background: #f57c00;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #c8e6c9;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .newsletter-form button {
+                padding: 12px;
+            }
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+
+
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>ShifaFlow</span>
+            </div>
+            <div class="header-controls">
+                <button class="dark-toggle" id="darkModeBtn">
+                    <i class="fas fa-moon"></i> Dark Mode
+                </button>
+                <button class="menu-toggle" id="menu-toggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <nav>
+                <ul id="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="sunnah-foods.html"><i class="fas fa-apple-alt"></i> Sunnah Foods</a></li>
+                    <li><a href="remedies.html"><i class="fas fa-mortar-pestle"></i> Remedies</a></li>
+                    <li><a href="mental-wellness.html"><i class="fas fa-brain"></i> Wellness</a></li>
+                    <li><a href="blog1.html"><i class="fas fa-blog"></i> Blogs</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Sunnah Foods & Their Timeless Benefits</h1>
+            <p>Learn about the Prophetic diet that brings spiritual and physical healing based on authentic Islamic
+                tradition and modern science.</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">14+</span>
+                    <span class="stat-label">Sunnah Foods</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1400+</span>
+                    <span class="stat-label">Years of Tradition</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Natural Healing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="sunnah-foods">
+        <div class="container">
+            <div class="section-title">
+                <h2>Powerful Sunnah Foods</h2>
+                <p>Discover the healing foods mentioned in the Quran and Sunnah that offer both spiritual blessings and
+                    physical wellness</p>
+            </div>
+            <div class="foods-grid">
+                <!-- Ajwa Dates Card -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #8d6e63, #a1887f);">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>Ajwa Dates</h3>
+                        <p>Dates from Paradise with exceptional healing properties mentioned by the Prophet ﷺ.</p>
+                        <div class="hadith-quote">
+                            "Whoever eats seven Ajwa dates in the morning, neither magic nor poison will harm him that
+                            day." – Sahih Bukhari
+                        </div>
+                        <div class="benefits-list">
+                            <h4>Health Benefits:</h4>
+                            <ul>
+                                <li>Protection from harm and evil</li>
+                                <li>Rich in antioxidants and fiber</li>
+                                <li>Boosts energy and digestion</li>
+                                <li>Supports heart health</li>
+                                <li>Natural sweetener alternative</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Honey Card -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #ff6f00, #ffa000);">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>Honey</h3>
+                        <p>The miraculous healing food mentioned in the Quran with powerful medicinal properties.</p>
+                        <div class="hadith-quote">
+                            "Make use of the two remedies: honey and the Quran." – Ibn Majah
+                        </div>
+                        <div class="benefits-list">
+                            <h4>Health Benefits:</h4>
+                            <ul>
+                                <li>Natural antibacterial properties</li>
+                                <li>Soothes sore throat and cough</li>
+                                <li>Rich in antioxidants</li>
+                                <li>Heals wounds and burns</li>
+                                <li>Boosts immune system</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Olive Oil Card -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #33691e, #689f38);">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>Olive Oil</h3>
+                        <p>The blessed oil from the blessed tree mentioned in both the Quran and Hadith.</p>
+                        <div class="hadith-quote">
+                            "Eat olive oil and anoint yourselves with it, for it comes from a blessed tree." – Tirmidhi
+                        </div>
+                        <div class="benefits-list">
+                            <h4>Health Benefits:</h4>
+                            <ul>
+                                <li>Supports heart health</li>
+                                <li>Rich in antioxidants</li>
+                                <li>Reduces inflammation</li>
+                                <li>Improves brain function</li>
+                                <li>Promotes skin health</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Barley (Talbina) Card -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #8d6e63, #a1887f);">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>Barley (Talbina)</h3>
+                        <p>A soothing porridge recommended by the Prophet ﷺ for emotional and physical healing.</p>
+                        <div class="hadith-quote">
+                            "Talbina brings relief to the heart of the sick and removes sorrow." – Ibn Majah
+                        </div>
+                        <div class="benefits-list">
+                            <h4>Health Benefits:</h4>
+                            <ul>
+                                <li>Relieves anxiety and grief</li>
+                                <li>Improves heart health</li>
+                                <li>Rich in fiber and nutrients</li>
+                                <li>Supports digestive system</li>
+                                <li>Calms the nervous system</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milk Card -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #f5f5f5, #e0e0e0); color: #333;">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>Milk</h3>
+                        <p>Pure and nutritious drink praised in the Quran and Hadith for its complete nutrition.</p>
+                        <div class="hadith-quote">
+                            "Whoever is given milk to drink should say: O Allah, bless it for us and give us more of
+                            it." – Tirmidhi
+                        </div>
+                        <div class="benefits-list">
+                            <h4>Health Benefits:</h4>
+                            <ul>
+                                <li>Strengthens bones and teeth</li>
+                                <li>Rich in calcium and protein</li>
+                                <li>Supports muscle growth</li>
+                                <li>Boosts immune function</li>
+                                <li>Promotes healthy skin</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Black Seed Card -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #1b5e20, #4caf50);">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>Black Seed (Kalonji)</h3>
+                        <p>The miraculous seed described by the Prophet ﷺ as a cure for every disease except death.</p>
+                        <div class="hadith-quote">
+                            "It is a cure for every disease except death." – Sahih Bukhari
+                        </div>
+                        <div class="benefits-list">
+                            <h4>Health Benefits:</h4>
+                            <ul>
+                                <li>Strengthens immune system</li>
+                                <li>Improves digestion</li>
+                                <li>Reduces inflammation</li>
+                                <li>Supports respiratory health</li>
+                                <li>Balances blood sugar</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="usage-guide">
+        <div class="container">
+            <div class="section-title">
+                <h2>How to Incorporate Sunnah Foods</h2>
+                <p>Practical guidance for incorporating these blessed foods into your daily life</p>
+            </div>
+            <div class="guide-grid">
+                <div class="guide-card">
+                    <i class="fas fa-pray"></i>
+                    <h3>Start with Intention</h3>
+                    <p>Begin by making sincere intention to follow the Sunnah and seek blessings from Allah.</p>
+                </div>
+                <div class="guide-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Consistency is Key</h3>
+                    <p>Use these foods regularly as recommended for best results and long-term benefits.</p>
+                </div>
+                <div class="guide-card">
+                    <i class="fas fa-balance-scale"></i>
+                    <h3>Moderation</h3>
+                    <p>Follow recommended dosages and don't overuse even natural remedies.</p>
+                </div>
+                <div class="guide-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Combine with Dua</h3>
+                    <p>Always accompany consumption with sincere supplication for complete healing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Begin Your Sunnah Nutrition Journey</h2>
+                <p>Start incorporating these blessed Sunnah foods into your life today and experience the natural
+                    healing power of Tibb-e-Nabawi. Remember that true healing comes from Allah, and these foods are
+                    means through which His mercy manifests.</p>
+                <a href="remedies.html" class="cta-button">Explore Prophetic Remedies</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column footer-about">
+                    <h3>About ShifaFlow</h3>
+                    <p>ShifaFlow is dedicated to reviving the healing traditions of Tibb-e-Nabawi (Prophetic Medicine)
+                        through authentic knowledge and practical remedies for modern wellness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="sunnah-foods.html"><i class="fas fa-chevron-right"></i> Sunnah Foods</a></li>
+                        <li><a href="remedies.html"><i class="fas fa-chevron-right"></i> Remedies</a></li>
+                        <li><a href="mental-wellness.html"><i class="fas fa-chevron-right"></i> Wellness</a></li>
+                        <li><a href="blog1.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Quranic Healing</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Prophetic Medicine</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Islamic Psychology</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Spiritual Wellness</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Research Papers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates on prophetic health tips and remedies.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ShifaFlow. All rights reserved. | Reviving Prophetic Healing Traditions</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script>
+        // Dark Mode Toggle
+        const darkModeBtn = document.getElementById('darkModeBtn');
+        const body = document.body;
+
+        // Check for saved dark mode preference
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            body.classList.add('dark');
+            darkModeBtn.innerHTML = '<i class="fas fa-sun"></i> Light Mode';
+        }
+
+        darkModeBtn.addEventListener('click', () => {
+            body.classList.toggle('dark');
+
+            if (body.classList.contains('dark')) {
+                localStorage.setItem('darkMode', 'enabled');
+                darkModeBtn.innerHTML = '<i class="fas fa-sun"></i> Light Mode';
+            } else {
+                localStorage.setItem('darkMode', 'disabled');
+                darkModeBtn.innerHTML = '<i class="fas fa-moon"></i> Dark Mode';
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+            menuToggle.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('nav') && !e.target.closest('.menu-toggle')) {
+                navLinks.classList.remove('show');
+                menuToggle.classList.remove('active');
+            }
+        });
+
+        // Newsletter form submission
+        const newsletterForm = document.querySelector('.newsletter-form');
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = newsletterForm.querySelector('input[type="email"]').value;
+            alert(`Thank you for subscribing with ${email}! You'll receive our wellness updates soon.`);
+            newsletterForm.reset();
+        });
+    </script>
+
+
+
+</body>
+
+</html>
